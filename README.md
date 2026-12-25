@@ -13,16 +13,20 @@ Status: Active Learner & Lab Builder
 To transition from foundational IT knowledge into a professional Tier 1 SOC Analyst role by mastering log analysis, SIEM operations, and incident response methodologies. I am building a robust home lab environment to simulate enterprise-grade security monitoring and detection engineering.
 
 🛠️ Technical Stack & Core Competencies
+
 Networking Fundamentals
 OSI Model: Deep understanding of layer-specific threats and traffic patterns.
 TCP/IP: Proficient in packet analysis, handshake states, and port scanning techniques.
 Subnetting: Capable of IP address planning and CIDR block management for segmented environments.
+
 Operating System Log Analysis
 Windows Event Logs: Familiarity with critical Event IDs (4624, 4625, 4688, 4624).
 Linux Syslog: Experience parsing /var/log/auth.log, syslog, and kern.log for unauthorized access and service anomalies.
+
 Security Certifications (In Progress)
 CompTIA Security+: Currently studying core security concepts, risk management, and cryptography.
 SIEM Tools
+
 Wazuh: Deploying open-source XDR/SIEM agents for endpoint visibility.
 Splunk: Learning SPL (Search Processing Language) for query construction and dashboard creation.
 
