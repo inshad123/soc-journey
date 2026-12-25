@@ -61,6 +61,6 @@ Apr 2027	Pass CompTIA Security+ Exam	⏳ Planned
 🔗 Connect With Me
 GitHub: https://github.com/inshad123
 LinkedIn: https://www.linkedin.com/in/mohammed-inshad-k-i/
-Email: [your.email@example.com]
+Email: Inshadpkd@gmail.com
 
 
